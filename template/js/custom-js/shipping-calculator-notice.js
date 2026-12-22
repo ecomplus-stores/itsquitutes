@@ -6,9 +6,7 @@ const NOTICE_CLASS = 'shipping-calculator-notice'
 
 const NOTICE_HTML = `
   <div class="${NOTICE_CLASS}" role="note">
-    <strong>Atenção:</strong> O prazo de postagem pode alterar o prazo do tipo de frete escolhido.
-    Os pacotes podem ser coletados em até 5 dias úteis, avaliem sua urgência.
-    Produtos de promoção não têm reposição ou troca.
+    <strong>Atenção:</strong> Produtos de promoção não têm reposição, troca ou devolução.
   </div>
 `
 
