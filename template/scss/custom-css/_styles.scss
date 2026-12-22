@@ -21,3 +21,20 @@
     font-size: var(--font-size-sm);
     line-height: 1.45;
 }
+
+.ferias-notice {
+    margin-top: 1rem;
+    margin-bottom: 1rem;
+    padding: 0.875rem 1rem;
+    border: 2px solid #e5194f;
+    border-radius: var(--border-radius);
+    background-color: #fff3f6;
+    color: #8a0c2e;
+    font-size: 1rem;
+    line-height: 1.45;
+    text-align: center;
+
+    strong {
+        color: #e5194f;
+    }
+}
