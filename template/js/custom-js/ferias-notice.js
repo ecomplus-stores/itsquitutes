@@ -7,8 +7,9 @@ const END_DATE = new Date('2027-03-01T00:00:00-03:00')
 const NOTICE_HTML = `
   <div id="${NOTICE_ID}" class="ferias-notice container" role="alert">
     <strong>Atenção:</strong> Avalie sua urgência antes de fechar seu pedido.
-    Estamos em modo férias, serão feitas até a segunda quinzena de fevereiro,
-    o prazo do frete só conta depois da postagem.
+    Estamos em férias e as postagens serão feitas até a segunda quinzena de fevereiro,
+    o prazo do frete só conta depois da postagem. Avalie sua urgência.
+    Não temos troca e nem devolução de produtos de promoção.
   </div>
 `
 
